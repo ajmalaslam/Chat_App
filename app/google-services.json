@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265479448460",
+    "project_id": "chat-app-a1654",
+    "storage_bucket": "chat-app-a1654.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265479448460:android:30ffb87f96c40fdf5218a9",
+        "android_client_info": {
+          "package_name": "com.ajmal.chatapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCls8h6jVjYYxB4uQ3G9KRmtxdmEladySI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
